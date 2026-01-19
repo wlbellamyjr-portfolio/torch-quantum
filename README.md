@@ -2,11 +2,6 @@
 
 A high-performance, PyTorch-native quantum circuit simulator for variational quantum algorithms and quantum machine learning.
 
-[![Tests](https://img.shields.io/badge/tests-115%20passed-brightgreen)]()
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)]()
-[![PyTorch](https://img.shields.io/badge/pytorch-2.0%2B-orange)]()
-[![License](https://img.shields.io/badge/license-MIT-green)]()
-
 ## Overview
 
 **torch-quantum** provides quantum circuit simulation with seamless PyTorch integration. Quantum layers work like any other `nn.Module`—compose them with classical layers, compute gradients with `loss.backward()`, and optimize with standard PyTorch optimizers.
@@ -400,7 +395,7 @@ If you use torch-quantum in your research, please cite:
 @software{torch_quantum,
   title = {torch-quantum: A PyTorch-Native Quantum Circuit Simulator},
   year = {2025},
-  url = {https://github.com/wlbellamyjr-portfolio/torch-quantum}
+  url = {https://github.com/LeeBellamyJr/torch-quantum}
 }
 ```
 
