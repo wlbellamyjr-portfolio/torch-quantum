@@ -399,10 +399,6 @@ If you use torch-quantum in your research, please cite:
 }
 ```
 
-## License
-
-MIT License - see [LICENSE](LICENSE) for details.
-
 ## Acknowledgments
 
 - Gate implementations verified against [Qiskit](https://qiskit.org/)
