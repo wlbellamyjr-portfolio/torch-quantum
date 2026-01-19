@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.egg-info/
+
+# Build
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+

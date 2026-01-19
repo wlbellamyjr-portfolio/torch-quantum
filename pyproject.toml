@@ -1,0 +1,82 @@
+# pyproject.toml
+
+[build-system]
+requires = ["setuptools>=45", "wheel", "torch>=2.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torch-quantum"
+version = "0.1.0"
+description = "Native quantum-aware autograd for PyTorch"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["quantum computing", "pytorch", "autograd", "machine learning"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+qiskit = [
+    "qiskit>=1.0.0",
+]
+pennylane = [
+    "pennylane>=0.30.0",
+]
+all = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "qiskit>=1.0.0",
+    "pennylane>=0.30.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/torch-quantum"
+Documentation = "https://github.com/yourusername/torch-quantum#readme"
+Repository = "https://github.com/yourusername/torch-quantum"
+Issues = "https://github.com/yourusername/torch-quantum/issues"
+
+[tool.setuptools.packages.find]
+exclude = ["tests*", "benchmarks*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+filterwarnings = [
+    "ignore::UserWarning:torch_quantum",
+]
+
+[tool.coverage.run]
+source = ["torch_quantum"]
+omit = ["torch_quantum/_simulator_py.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]
