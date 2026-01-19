@@ -394,7 +394,7 @@ If you use torch-quantum in your research, please cite:
 ```bibtex
 @software{torch_quantum,
   title = {torch-quantum: A PyTorch-Native Quantum Circuit Simulator},
-  year = {2025},
+  year = {2026},
   url = {https://github.com/LeeBellamyJr/torch-quantum}
 }
 ```
